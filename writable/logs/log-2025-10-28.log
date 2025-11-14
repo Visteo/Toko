@@ -1,0 +1,404 @@
+DEBUG - 2025-10-28 11:18:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:18:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-28 11:19:14 --> mysqli_sql_exception: MySQL server has gone away in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\toko\app\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('user@gmail.com', '95c946bf622ef93...')
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-10-28 11:19:14 --> CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+[Method: POST, Route: home/cek-login]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbl_user`
+WHERE `email` = :email:
+AND `password` = :password:', [...], false)
+ 2 APPPATH\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('user@gmail.com', '95c946bf622ef93b0a211cd0fd028dfdfcf7e39e')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-28 11:19:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tbl_user`
+WHERE `email` = \'user@gmail.com\'
+AND `password` = \'95c946bf622ef93b0a211cd0fd028dfdfcf7e39e\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tbl_user`
+WHERE `email` = \'user@gmail.com\'
+AND `password` = \'95c946bf622ef93b0a211cd0fd028dfdfcf7e39e\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbl_user`
+WHERE `email` = :email:
+AND `password` = :password:', [...], false)
+ 4 APPPATH\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('user@gmail.com', '95c946bf622ef93b0a211cd0fd028dfdfcf7e39e')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-28 11:19:14 --> [Caused by] mysqli_sql_exception: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `tbl_user`
+WHERE `email` = \'user@gmail.com\'
+AND `password` = \'95c946bf622ef93b0a211cd0fd028dfdfcf7e39e\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tbl_user`
+WHERE `email` = \'user@gmail.com\'
+AND `password` = \'95c946bf622ef93b0a211cd0fd028dfdfcf7e39e\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tbl_user`
+WHERE `email` = \'user@gmail.com\'
+AND `password` = \'95c946bf622ef93b0a211cd0fd028dfdfcf7e39e\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbl_user`
+WHERE `email` = :email:
+AND `password` = :password:', [...], false)
+ 5 APPPATH\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('user@gmail.com', '95c946bf622ef93b0a211cd0fd028dfdfcf7e39e')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-28 11:19:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-28 11:19:32 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_kasir', 3306, '', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\toko\app\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('admin@gmail.com', 'd033e22ae348aeb...')
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 D:\xampp\htdocs\toko\app\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\xampp\htdocs\toko\app\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('admin@gmail.com', 'd033e22ae348aeb...')
+#5 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-10-28 11:19:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: home/cek-login]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbl_user`
+WHERE `email` = :email:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('admin@gmail.com', 'd033e22ae348aeb5660fc2140aec35850c4da997')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-28 11:20:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:20:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:20:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:20:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-28 11:20:47 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_kasir', 3306, '', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\toko\app\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('admin@gmail.com', 'd033e22ae348aeb...')
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 D:\xampp\htdocs\toko\app\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\xampp\htdocs\toko\app\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('admin@gmail.com', 'd033e22ae348aeb...')
+#5 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-10-28 11:20:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: home/cek-login]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbl_user`
+WHERE `email` = :email:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Models\ModelUser.php(41): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(43): App\Models\ModelUser->LoginUser('admin@gmail.com', 'd033e22ae348aeb5660fc2140aec35850c4da997')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->postCekLogin()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-28 11:21:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:21:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:21:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:21:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:21:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:21:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:21:17 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:21:17 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 11:21:17 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 11:22:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:22:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:22:24 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:22:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:22:24 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:22:24 --> Grand Total dari cart: 76500
+DEBUG - 2025-10-28 11:22:24 --> Jumlah item di keranjang: 1
+DEBUG - 2025-10-28 11:22:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:22:29 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:22:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:22:30 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:22:30 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 11:22:30 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 11:22:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:22:30 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:22:30 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 11:22:30 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 11:22:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:22:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:22:39 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:22:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:22:39 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:22:39 --> Grand Total dari cart: 80000
+DEBUG - 2025-10-28 11:22:39 --> Jumlah item di keranjang: 1
+DEBUG - 2025-10-28 11:22:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:22:54 --> createMidtransTransaction => no_faktur=202510280001, grand_total=80000, diskon=2500, amount_to_pay=77500
+INFO - 2025-10-28 11:22:54 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:23:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:23:38 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:23:38 --> Dibayar: 77500
+DEBUG - 2025-10-28 11:23:38 --> Kembalian: 0
+DEBUG - 2025-10-28 11:23:38 --> No Faktur: 202510280001
+DEBUG - 2025-10-28 11:23:38 --> Diskon: 2500
+DEBUG - 2025-10-28 11:23:38 --> Payment Method: midtrans
+DEBUG - 2025-10-28 11:23:38 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202510280001","kode_produk":"222","harga":20000,"modal":"10000","qty":4,"total_harga":80000,"untung":40000}
+DEBUG - 2025-10-28 11:23:38 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202510280001","tgl_jual":"2025-10-28","jam":"11:23:38","grand_total":80000,"diskon":"2500","total_setelah_diskon":77500,"dibayar":77500,"kembalian":0,"id_user":"2","payment_method":"midtrans","payment_status":"pending"}
+DEBUG - 2025-10-28 11:23:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 11:23:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:23:40 --> Cart Class Initialized
+DEBUG - 2025-10-28 11:23:40 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 11:23:40 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 11:23:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 11:23:41 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:20:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:20:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:20:09 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:20:09 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:20:09 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:20:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:20:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:20:20 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:20:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:20:20 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:20:20 --> Grand Total dari cart: 60000
+DEBUG - 2025-10-28 13:20:20 --> Jumlah item di keranjang: 1
+DEBUG - 2025-10-28 13:20:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:20:24 --> createMidtransTransaction => no_faktur=202510280002, grand_total=60000, diskon=0, amount_to_pay=60000
+INFO - 2025-10-28 13:20:24 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:20:24 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202510280002","kode_produk":"222","harga":20000,"modal":"10000","qty":3,"total_harga":60000,"untung":30000}
+DEBUG - 2025-10-28 13:20:24 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202510280002","tgl_jual":"2025-10-28","jam":"13:20:24","grand_total":60000,"diskon":0,"total_setelah_diskon":60000,"dibayar":60000,"kembalian":0,"id_user":"2","payment_method":"midtrans","payment_status":"pending"}
+DEBUG - 2025-10-28 13:21:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:21:13 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:21:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:21:13 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:21:13 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:21:13 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:21:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:21:14 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:21:14 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:21:14 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:23:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:23:04 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:23:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:23:04 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:23:04 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:23:04 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:23:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:23:05 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:23:05 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:23:05 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:23:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:23:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:23:12 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:23:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:23:13 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:23:13 --> Grand Total dari cart: 25000
+DEBUG - 2025-10-28 13:23:13 --> Jumlah item di keranjang: 1
+DEBUG - 2025-10-28 13:23:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:23:15 --> createMidtransTransaction => no_faktur=202510280003, grand_total=25000, diskon=0, amount_to_pay=25000
+INFO - 2025-10-28 13:23:15 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:23:15 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202510280003","kode_produk":"111","harga":25000,"modal":"15000","qty":1,"total_harga":25000,"untung":10000}
+DEBUG - 2025-10-28 13:23:15 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202510280003","tgl_jual":"2025-10-28","jam":"13:23:15","grand_total":25000,"diskon":0,"total_setelah_diskon":25000,"dibayar":25000,"kembalian":0,"id_user":"2","payment_method":"midtrans","payment_status":"pending"}
+DEBUG - 2025-10-28 13:24:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:24:14 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:24:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:24:14 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:24:14 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:24:14 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:24:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:24:14 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:24:14 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:24:14 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:29:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:29:16 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:29:16 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:29:16 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:29:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:29:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:29:24 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:29:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:29:24 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:29:24 --> Grand Total dari cart: 50000
+DEBUG - 2025-10-28 13:29:24 --> Jumlah item di keranjang: 1
+DEBUG - 2025-10-28 13:29:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:29:31 --> createMidtransTransaction => no_faktur=202510280004, grand_total=50000, diskon=2500, amount_to_pay=47500
+INFO - 2025-10-28 13:29:31 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:29:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:29:47 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:29:47 --> Dibayar: 47500
+DEBUG - 2025-10-28 13:29:47 --> Kembalian: 0
+DEBUG - 2025-10-28 13:29:47 --> No Faktur: 202510280004
+DEBUG - 2025-10-28 13:29:47 --> Diskon: 2500
+DEBUG - 2025-10-28 13:29:47 --> Payment Method: midtrans
+DEBUG - 2025-10-28 13:29:47 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202510280004","kode_produk":"111","harga":25000,"modal":"15000","qty":2,"total_harga":50000,"untung":20000}
+DEBUG - 2025-10-28 13:29:47 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202510280004","tgl_jual":"2025-10-28","jam":"13:29:47","grand_total":50000,"diskon":"2500","total_setelah_diskon":47500,"dibayar":47500,"kembalian":0,"id_user":"2","payment_method":"midtrans","payment_status":"pending"}
+DEBUG - 2025-10-28 13:29:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:29:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:29:50 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:29:50 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:29:50 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:29:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:29:50 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:30:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:30:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:30:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:30:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:31:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:31:12 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:31:12 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:31:12 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:56:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:56:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:56:45 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:56:45 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:56:45 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:56:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:57:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:57:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:57:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:57:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:57:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:57:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:57:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:57:35 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:57:35 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:57:35 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:57:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:57:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:57:44 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:57:44 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:57:44 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:58:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:58:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:58:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:58:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 13:59:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:59:31 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:59:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:59:31 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:59:31 --> Grand Total dari cart: 75000
+DEBUG - 2025-10-28 13:59:31 --> Jumlah item di keranjang: 1
+DEBUG - 2025-10-28 13:59:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:59:44 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:59:44 --> Dibayar: 75000
+DEBUG - 2025-10-28 13:59:44 --> Kembalian: 0
+DEBUG - 2025-10-28 13:59:44 --> No Faktur: 202510280005
+DEBUG - 2025-10-28 13:59:44 --> Diskon: 0
+DEBUG - 2025-10-28 13:59:44 --> Payment Method: cash
+DEBUG - 2025-10-28 13:59:44 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202510280005","kode_produk":"111","harga":25000,"modal":"15000","qty":3,"total_harga":75000,"untung":30000}
+DEBUG - 2025-10-28 13:59:44 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202510280005","tgl_jual":"2025-10-28","jam":"13:59:44","grand_total":75000,"diskon":"0","total_setelah_diskon":75000,"dibayar":"75000","kembalian":"0","id_user":"2","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-10-28 13:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:59:48 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:59:48 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:59:48 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:59:48 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-28 13:59:48 --> Cart Class Initialized
+DEBUG - 2025-10-28 13:59:48 --> Grand Total dari cart: 0
+DEBUG - 2025-10-28 13:59:48 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-28 13:59:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:01:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:01:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:01:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:03:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:04:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:04:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:04:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:04:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:05:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:05:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:08:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:08:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:08:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:09:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:09:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:09:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:09:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:09:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:09:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:10:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:11:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:12:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:12:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-28 14:12:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

@@ -1,0 +1,559 @@
+DEBUG - 2025-05-28 09:26:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 09:26:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 09:26:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 09:26:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 09:26:23 --> Cart Class Initialized
+DEBUG - 2025-05-28 09:36:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 09:36:16 --> Cart Class Initialized
+DEBUG - 2025-05-28 09:36:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 09:36:22 --> Cart Class Initialized
+DEBUG - 2025-05-28 09:39:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 09:39:41 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:00:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:00:44 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:00:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:00:54 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:00:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:00:55 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:00:58 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:00:58 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:04:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:04:13 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:06:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:06:32 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:06:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:06:41 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:06:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:06:41 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:07:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:07:03 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:08:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:08:52 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:09:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:09:00 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:09:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:09:00 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:09:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:09:13 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:09:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:09:13 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:09:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 10:09:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:09:21 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:09:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:09:21 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:11:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:11:23 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:13:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:13:11 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:13:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:13:47 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:14:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:14:54 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:15:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:15:26 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:17:34 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:17:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:17:50 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:17:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:17:58 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:18:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:18:24 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:18:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:18:59 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:19:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:19:51 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:20:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:20:31 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:20:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:20:37 --> Cart Class Initialized
+DEBUG - 2025-05-28 10:22:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 10:22:41 --> Cart Class Initialized
+DEBUG - 2025-05-28 11:27:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 11:27:06 --> Cart Class Initialized
+ERROR - 2025-05-28 11:27:10 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_kasir', 3306, '', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(42): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(21): App\Models\ModelPenjualan->getAllProducts()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#3 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(42): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(21): App\Models\ModelPenjualan->getAllProducts()
+#5 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-05-28 11:27:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: penjualan]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_produk`.*, `tbl_kategori`.`nama_kategori`, `tbl_satuan`.`nama_satuan`
+FROM `tbl_produk`
+LEFT JOIN `tbl_kategori` ON `tbl_kategori`.`id_kategori` = `tbl_produk`.`id_kategori`
+LEFT JOIN `tbl_satuan` ON `tbl_satuan`.`id_satuan` = `tbl_produk`.`id_satuan`', [], false)
+ 3 APPPATH\Models\ModelPenjualan.php(42): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Penjualan.php(21): App\Models\ModelPenjualan->getAllProducts()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-28 11:27:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 11:27:18 --> Cart Class Initialized
+DEBUG - 2025-05-28 11:28:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 11:28:30 --> Cart Class Initialized
+DEBUG - 2025-05-28 11:30:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 11:30:05 --> Cart Class Initialized
+DEBUG - 2025-05-28 11:30:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 11:30:05 --> Cart Class Initialized
+DEBUG - 2025-05-28 11:30:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 11:30:17 --> Cart Class Initialized
+DEBUG - 2025-05-28 11:53:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 11:53:30 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:05:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:05:07 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:05:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:05:08 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:05:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:05:18 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:05:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:05:18 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:05:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:05:26 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:06:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:06:34 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:06:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:06:34 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:07:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:07:03 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:07:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:07:04 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:07:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:07:27 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:07:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:07:27 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:19:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:19:35 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:19:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:19:37 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:19:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:19:37 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:19:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:19:45 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:19:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:19:45 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:38:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:38:13 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:38:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:38:14 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:38:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:38:14 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:39:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:39:21 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:54:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:54:11 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:54:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:54:12 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:54:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:54:21 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:54:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:54:21 --> Cart Class Initialized
+DEBUG - 2025-05-28 12:55:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 12:55:53 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:14:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 15:14:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 15:14:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 15:14:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 15:14:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 15:14:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 15:14:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:14:42 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:14:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:14:53 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:14:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:14:54 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:15:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:15:03 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:15:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:15:03 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:15:06 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:15:06 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:48:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:48:49 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:48:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:48:49 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:48:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:48:56 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:48:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:48:56 --> Cart Class Initialized
+DEBUG - 2025-05-28 15:50:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 15:50:08 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:03:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:03:01 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:03:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:03:02 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:03:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:03:08 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:03:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:03:08 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:03:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:03:49 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:03:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:03:50 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:06:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:06:30 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:06:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:06:31 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:06:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:06:31 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:06:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:06:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:06:42 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:06:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:06:42 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:06:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:06:48 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:06:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:06:48 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:14:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:14:37 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:14:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:14:38 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:14:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:14:39 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:14:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:14:43 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:14:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:14:43 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:14:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:14:52 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:14:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:14:52 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:15:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:15:42 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:15:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:15:42 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:15:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:15:47 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:15:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:15:48 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:17:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:17:32 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:17:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:17:32 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:17:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:17:32 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:18:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:18:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:18:39 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:18:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:18:39 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:18:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:18:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:18:45 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:18:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:18:46 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:19:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:19:11 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:19:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:19:11 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:19:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:19:54 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:19:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:19:55 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:19:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:19:58 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:19:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:19:58 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:20:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:20:39 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:20:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:20:39 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:21:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:21:26 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:28:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:28:08 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:28:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:28:09 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:28:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:28:09 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:28:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:28:10 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:28:11 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:28:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:28:15 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:28:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:28:16 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:29:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:29:14 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:29:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:29:14 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:29:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:29:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:29:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:29:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:29:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:29:45 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:30:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:30:00 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:30:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:30:00 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:30:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:30:07 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:30:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:30:07 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:31:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:31:51 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:31:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:31:52 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:31:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:31:53 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:31:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:31:53 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:31:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:31:53 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:31:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:31:53 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:31:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:31:53 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:32:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:32:00 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:32:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:32:00 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:32:14 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:32:14 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:32:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:32:21 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:32:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:32:21 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:33:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:33:23 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:33:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:33:24 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:40:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:40:37 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:40:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:40:38 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:40:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:40:38 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:40:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:40:45 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:40:45 --> Dibayar: 200000
+DEBUG - 2025-05-28 16:40:45 --> Kembalian: 60000
+DEBUG - 2025-05-28 16:40:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:40:48 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:41:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:41:17 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:41:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:41:17 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:41:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:41:18 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:41:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:41:18 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:41:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:41:21 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:41:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:41:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:41:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:41:47 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:41:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:41:47 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:41:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:41:57 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:41:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:41:57 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:42:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:42:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:42:02 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:42:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:42:02 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:42:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:42:16 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:42:16 --> Dibayar: 115000
+DEBUG - 2025-05-28 16:42:16 --> Kembalian: 4500
+DEBUG - 2025-05-28 16:42:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:42:20 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:43:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:43:00 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:43:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:43:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:43:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:43:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:43:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:43:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:43:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:43:40 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:43:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:43:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:43:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:43:53 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:43:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:43:53 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:43:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:43:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:43:59 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:44:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:44:00 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:44:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:44:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:44:05 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:44:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:44:05 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:44:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:44:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:44:08 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:44:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:44:08 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:44:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:44:14 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:44:14 --> Dibayar: 200000
+DEBUG - 2025-05-28 16:44:14 --> Kembalian: 4500
+DEBUG - 2025-05-28 16:44:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:44:16 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:44:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:44:34 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:44:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:44:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:44:48 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:45:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:45:37 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:45:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:45:37 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:45:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:45:41 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:45:41 --> Dibayar: 30000
+DEBUG - 2025-05-28 16:45:41 --> Kembalian: 4500
+DEBUG - 2025-05-28 16:46:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:46:32 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:46:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:46:44 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:46:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:46:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:46:59 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:47:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:58:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:58:29 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:58:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:58:30 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:58:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:58:30 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:58:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:58:31 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:58:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:58:38 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:03 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:03 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:04 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:04 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:04 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:04 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:04 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:05 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:05 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:12 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 16:59:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:28 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:29 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:31 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:36 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:36 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:43 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:43 --> Dibayar: 30000
+DEBUG - 2025-05-28 16:59:43 --> Kembalian: 5000
+DEBUG - 2025-05-28 16:59:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 16:59:46 --> Cart Class Initialized
+DEBUG - 2025-05-28 16:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:01:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:25 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:25 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:26 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:26 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:26 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:26 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:26 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:27 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:01:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:01:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:01:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:01:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:01:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:47 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:01:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:59 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:01:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:01:59 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:02:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:02:09 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:02:09 --> Dibayar: 50000
+DEBUG - 2025-05-28 17:02:09 --> Kembalian: 30000
+DEBUG - 2025-05-28 17:02:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:02:12 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:02:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:02:46 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:02:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:02:46 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-28 17:02:49 --> Cart Class Initialized
+DEBUG - 2025-05-28 17:02:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:03:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:03:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:03:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:03:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:03:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:03:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-28 17:03:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

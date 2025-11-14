@@ -1,0 +1,43 @@
+DEBUG - 2025-10-18 22:36:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:36:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:37:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:37:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:37:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:37:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:37:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:37:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:37:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:37:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-18 22:37:27 --> Cart Class Initialized
+DEBUG - 2025-10-18 22:37:27 --> Grand Total dari cart: 0
+DEBUG - 2025-10-18 22:37:27 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-18 22:37:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:37:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-18 22:37:43 --> Cart Class Initialized
+DEBUG - 2025-10-18 22:37:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-18 22:37:43 --> Cart Class Initialized
+DEBUG - 2025-10-18 22:37:43 --> Grand Total dari cart: 100000
+DEBUG - 2025-10-18 22:37:43 --> Jumlah item di keranjang: 1
+DEBUG - 2025-10-18 22:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-18 22:37:58 --> Cart Class Initialized
+DEBUG - 2025-10-18 22:37:58 --> Dibayar: 100000
+DEBUG - 2025-10-18 22:37:58 --> Kembalian: 0
+DEBUG - 2025-10-18 22:37:58 --> No Faktur: 202510180001
+DEBUG - 2025-10-18 22:37:58 --> Diskon: 0
+DEBUG - 2025-10-18 22:37:58 --> Payment Method: cash
+DEBUG - 2025-10-18 22:37:58 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202510180001","kode_produk":"222","harga":20000,"modal":"10000","qty":5,"total_harga":100000,"untung":50000}
+DEBUG - 2025-10-18 22:37:58 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202510180001","tgl_jual":"2025-10-18","jam":"22:37:58","grand_total":100000,"diskon":"0","total_setelah_diskon":100000,"dibayar":"100000","kembalian":"0","id_user":"1","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-10-18 22:38:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-18 22:38:03 --> Cart Class Initialized
+DEBUG - 2025-10-18 22:38:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-18 22:38:03 --> Cart Class Initialized
+DEBUG - 2025-10-18 22:38:03 --> Grand Total dari cart: 0
+DEBUG - 2025-10-18 22:38:03 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-18 22:38:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-18 22:38:03 --> Cart Class Initialized
+DEBUG - 2025-10-18 22:38:03 --> Grand Total dari cart: 0
+DEBUG - 2025-10-18 22:38:03 --> Jumlah item di keranjang: 0
+DEBUG - 2025-10-18 22:40:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:40:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:40:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 22:40:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

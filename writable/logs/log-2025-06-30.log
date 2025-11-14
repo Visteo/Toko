@@ -1,0 +1,397 @@
+DEBUG - 2025-06-30 21:14:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:14:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:15:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:15:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:15:07 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:15:07 --> Grand Total dari cart: 0
+DEBUG - 2025-06-30 21:15:07 --> Jumlah item di keranjang: 0
+DEBUG - 2025-06-30 21:15:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:15:45 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:15:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:15:45 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:15:45 --> Grand Total dari cart: 20000
+DEBUG - 2025-06-30 21:15:45 --> Jumlah item di keranjang: 1
+DEBUG - 2025-06-30 21:16:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:16:24 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:16:24 --> Dibayar: 20000
+DEBUG - 2025-06-30 21:16:24 --> Kembalian: 0
+DEBUG - 2025-06-30 21:16:24 --> No Faktur: 202506300001
+DEBUG - 2025-06-30 21:16:24 --> Diskon: 0
+DEBUG - 2025-06-30 21:16:24 --> Payment Method: cash
+DEBUG - 2025-06-30 21:16:24 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202506300001","kode_produk":"222","harga":20000,"modal":"10000","qty":1,"total_harga":20000,"untung":10000}
+DEBUG - 2025-06-30 21:16:24 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202506300001","tgl_jual":"2025-06-30","jam":"21:16:24","grand_total":20000,"diskon":"0","total_setelah_diskon":20000,"dibayar":"20000","kembalian":"0","id_user":"1","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-06-30 21:16:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:16:30 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:16:30 --> Dibayar: 20000
+DEBUG - 2025-06-30 21:16:30 --> Kembalian: 0
+DEBUG - 2025-06-30 21:16:30 --> No Faktur: 202506300001
+DEBUG - 2025-06-30 21:16:30 --> Diskon: 0
+DEBUG - 2025-06-30 21:16:30 --> Payment Method: cash
+DEBUG - 2025-06-30 21:16:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-06-30 21:16:38 --> mysqli_sql_exception: MySQL server has gone away in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tbl_jua...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbl_jua...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbl_jua...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_jua...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(113): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(260): App\Models\ModelPenjualan->getDataStruk('202506300001')
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->printStruk('202506300001')
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-06-30 21:16:38 --> CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+[Method: GET, Route: penjualan/printStruk/202506300001]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_jual`.*, `tbl_user`.`nama_user`, `tbl_setting`.`nama_toko`, `tbl_setting`.`slogan`, `tbl_setting`.`alamat`, `tbl_setting`.`no_telpon`
+FROM `tbl_jual`
+LEFT JOIN `tbl_user` ON `tbl_user`.`id_user` = `tbl_jual`.`id_user`
+LEFT JOIN `tbl_setting` ON `tbl_setting`.`id` = 1
+WHERE `tbl_jual`.`no_faktur` = :tbl_jual.no_faktur:', [...], false)
+ 2 APPPATH\Models\ModelPenjualan.php(113): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Penjualan.php(260): App\Models\ModelPenjualan->getDataStruk('202506300001')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Penjualan->printStruk('202506300001')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-30 21:16:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbl_jual`.*, `tbl_user`.`nama_user`, `tbl_setting`.`nama_toko`, `tbl_setting`.`slogan`, `tbl_setting`.`alamat`, `tbl_setting`.`no_telpon`
+FROM `tbl_jual`
+LEFT JOIN `tbl_user` ON `tbl_user`.`id_user` = `tbl_jual`.`id_user`
+LEFT JOIN `tbl_setting` ON `tbl_setting`.`id` = 1
+WHERE `tbl_jual`.`no_faktur` = \'202506300001\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbl_jual`.*, `tbl_user`.`nama_user`, `tbl_setting`.`nama_toko`, `tbl_setting`.`slogan`, `tbl_setting`.`alamat`, `tbl_setting`.`no_telpon`
+FROM `tbl_jual`
+LEFT JOIN `tbl_user` ON `tbl_user`.`id_user` = `tbl_jual`.`id_user`
+LEFT JOIN `tbl_setting` ON `tbl_setting`.`id` = 1
+WHERE `tbl_jual`.`no_faktur` = \'202506300001\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_jual`.*, `tbl_user`.`nama_user`, `tbl_setting`.`nama_toko`, `tbl_setting`.`slogan`, `tbl_setting`.`alamat`, `tbl_setting`.`no_telpon`
+FROM `tbl_jual`
+LEFT JOIN `tbl_user` ON `tbl_user`.`id_user` = `tbl_jual`.`id_user`
+LEFT JOIN `tbl_setting` ON `tbl_setting`.`id` = 1
+WHERE `tbl_jual`.`no_faktur` = :tbl_jual.no_faktur:', [...], false)
+ 4 APPPATH\Models\ModelPenjualan.php(113): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Penjualan.php(260): App\Models\ModelPenjualan->getDataStruk('202506300001')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Penjualan->printStruk('202506300001')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-30 21:16:38 --> [Caused by] mysqli_sql_exception: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tbl_jual`.*, `tbl_user`.`nama_user`, `tbl_setting`.`nama_toko`, `tbl_setting`.`slogan`, `tbl_setting`.`alamat`, `tbl_setting`.`no_telpon`
+FROM `tbl_jual`
+LEFT JOIN `tbl_user` ON `tbl_user`.`id_user` = `tbl_jual`.`id_user`
+LEFT JOIN `tbl_setting` ON `tbl_setting`.`id` = 1
+WHERE `tbl_jual`.`no_faktur` = \'202506300001\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbl_jual`.*, `tbl_user`.`nama_user`, `tbl_setting`.`nama_toko`, `tbl_setting`.`slogan`, `tbl_setting`.`alamat`, `tbl_setting`.`no_telpon`
+FROM `tbl_jual`
+LEFT JOIN `tbl_user` ON `tbl_user`.`id_user` = `tbl_jual`.`id_user`
+LEFT JOIN `tbl_setting` ON `tbl_setting`.`id` = 1
+WHERE `tbl_jual`.`no_faktur` = \'202506300001\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbl_jual`.*, `tbl_user`.`nama_user`, `tbl_setting`.`nama_toko`, `tbl_setting`.`slogan`, `tbl_setting`.`alamat`, `tbl_setting`.`no_telpon`
+FROM `tbl_jual`
+LEFT JOIN `tbl_user` ON `tbl_user`.`id_user` = `tbl_jual`.`id_user`
+LEFT JOIN `tbl_setting` ON `tbl_setting`.`id` = 1
+WHERE `tbl_jual`.`no_faktur` = \'202506300001\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_jual`.*, `tbl_user`.`nama_user`, `tbl_setting`.`nama_toko`, `tbl_setting`.`slogan`, `tbl_setting`.`alamat`, `tbl_setting`.`no_telpon`
+FROM `tbl_jual`
+LEFT JOIN `tbl_user` ON `tbl_user`.`id_user` = `tbl_jual`.`id_user`
+LEFT JOIN `tbl_setting` ON `tbl_setting`.`id` = 1
+WHERE `tbl_jual`.`no_faktur` = :tbl_jual.no_faktur:', [...], false)
+ 5 APPPATH\Models\ModelPenjualan.php(113): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Penjualan.php(260): App\Models\ModelPenjualan->getDataStruk('202506300001')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Penjualan->printStruk('202506300001')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-06-30 21:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:16:38 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:16:38 --> Cart Class Initialized
+ERROR - 2025-06-30 21:16:43 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_kasir', 3306, '', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#3 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+#5 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-06-30 21:16:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: penjualan]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_produk`.*, `tbl_kategori`.`nama_kategori`, `tbl_satuan`.`nama_satuan`
+FROM `tbl_produk`
+LEFT JOIN `tbl_kategori` ON `tbl_kategori`.`id_kategori` = `tbl_produk`.`id_kategori`
+LEFT JOIN `tbl_satuan` ON `tbl_satuan`.`id_satuan` = `tbl_produk`.`id_satuan`', [], false)
+ 3 APPPATH\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-06-30 21:16:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:16:43 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:16:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:16:43 --> Cart Class Initialized
+ERROR - 2025-06-30 21:16:47 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_kasir', 3306, '', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#3 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+#5 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-06-30 21:16:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: penjualan]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_produk`.*, `tbl_kategori`.`nama_kategori`, `tbl_satuan`.`nama_satuan`
+FROM `tbl_produk`
+LEFT JOIN `tbl_kategori` ON `tbl_kategori`.`id_kategori` = `tbl_produk`.`id_kategori`
+LEFT JOIN `tbl_satuan` ON `tbl_satuan`.`id_satuan` = `tbl_produk`.`id_satuan`', [], false)
+ 3 APPPATH\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-06-30 21:16:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:16:47 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:16:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:16:47 --> Cart Class Initialized
+ERROR - 2025-06-30 21:16:51 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_kasir', 3306, '', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#3 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+#5 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-06-30 21:16:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: penjualan]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_produk`.*, `tbl_kategori`.`nama_kategori`, `tbl_satuan`.`nama_satuan`
+FROM `tbl_produk`
+LEFT JOIN `tbl_kategori` ON `tbl_kategori`.`id_kategori` = `tbl_produk`.`id_kategori`
+LEFT JOIN `tbl_satuan` ON `tbl_satuan`.`id_satuan` = `tbl_produk`.`id_satuan`', [], false)
+ 3 APPPATH\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-06-30 21:16:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:16:55 --> Cart Class Initialized
+ERROR - 2025-06-30 21:16:59 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_kasir', 3306, '', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_pro...', Array, false)
+#3 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+#5 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-06-30 21:16:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: penjualan]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_produk`.*, `tbl_kategori`.`nama_kategori`, `tbl_satuan`.`nama_satuan`
+FROM `tbl_produk`
+LEFT JOIN `tbl_kategori` ON `tbl_kategori`.`id_kategori` = `tbl_produk`.`id_kategori`
+LEFT JOIN `tbl_satuan` ON `tbl_satuan`.`id_satuan` = `tbl_produk`.`id_satuan`', [], false)
+ 3 APPPATH\Models\ModelPenjualan.php(41): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Penjualan.php(32): App\Models\ModelPenjualan->getAllProducts()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Penjualan->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-06-30 21:17:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:08 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:08 --> Grand Total dari cart: 0
+DEBUG - 2025-06-30 21:17:08 --> Jumlah item di keranjang: 0
+DEBUG - 2025-06-30 21:17:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:17:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:17:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:33 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:34 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:34 --> Grand Total dari cart: 0
+DEBUG - 2025-06-30 21:17:34 --> Jumlah item di keranjang: 0
+DEBUG - 2025-06-30 21:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:34 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:34 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:34 --> Grand Total dari cart: 20000
+DEBUG - 2025-06-30 21:17:34 --> Jumlah item di keranjang: 1
+DEBUG - 2025-06-30 21:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:34 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:34 --> Grand Total dari cart: 20000
+DEBUG - 2025-06-30 21:17:34 --> Jumlah item di keranjang: 1
+DEBUG - 2025-06-30 21:17:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:40 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:40 --> Dibayar: 20000
+DEBUG - 2025-06-30 21:17:40 --> Kembalian: 0
+DEBUG - 2025-06-30 21:17:40 --> No Faktur: 202506300002
+DEBUG - 2025-06-30 21:17:40 --> Diskon: 0
+DEBUG - 2025-06-30 21:17:40 --> Payment Method: cash
+DEBUG - 2025-06-30 21:17:40 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202506300002","kode_produk":"222","harga":20000,"modal":"10000","qty":1,"total_harga":20000,"untung":10000}
+DEBUG - 2025-06-30 21:17:40 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202506300002","tgl_jual":"2025-06-30","jam":"21:17:40","grand_total":20000,"diskon":"0","total_setelah_diskon":20000,"dibayar":"20000","kembalian":"0","id_user":"1","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-06-30 21:17:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:17:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:46 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:46 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:46 --> Grand Total dari cart: 0
+DEBUG - 2025-06-30 21:17:46 --> Jumlah item di keranjang: 0
+DEBUG - 2025-06-30 21:17:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:17:48 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:17:48 --> Grand Total dari cart: 0
+DEBUG - 2025-06-30 21:17:48 --> Jumlah item di keranjang: 0
+DEBUG - 2025-06-30 21:17:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:18:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:18:22 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:18:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:18:23 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:18:23 --> Grand Total dari cart: 25000
+DEBUG - 2025-06-30 21:18:23 --> Jumlah item di keranjang: 1
+DEBUG - 2025-06-30 21:18:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:18:27 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:18:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:18:27 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:18:27 --> Grand Total dari cart: 60000
+DEBUG - 2025-06-30 21:18:27 --> Jumlah item di keranjang: 2
+DEBUG - 2025-06-30 21:18:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:18:53 --> createMidtransTransaction => no_faktur=202506300003, grand_total=60000, diskon=5000, amount_to_pay=55000
+INFO - 2025-06-30 21:18:53 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:19:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:19:32 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:19:32 --> Dibayar: 55000
+DEBUG - 2025-06-30 21:19:32 --> Kembalian: 0
+DEBUG - 2025-06-30 21:19:32 --> No Faktur: 202506300003
+DEBUG - 2025-06-30 21:19:32 --> Diskon: 5000
+DEBUG - 2025-06-30 21:19:32 --> Payment Method: midtrans
+DEBUG - 2025-06-30 21:19:32 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202506300003","kode_produk":"111","harga":25000,"modal":"15000","qty":1,"total_harga":25000,"untung":10000}
+DEBUG - 2025-06-30 21:19:32 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202506300003","kode_produk":"113","harga":35000,"modal":"20000","qty":1,"total_harga":35000,"untung":15000}
+DEBUG - 2025-06-30 21:19:32 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202506300003","tgl_jual":"2025-06-30","jam":"21:19:32","grand_total":60000,"diskon":"5000","total_setelah_diskon":55000,"dibayar":55000,"kembalian":0,"id_user":"1","payment_method":"midtrans","payment_status":"pending"}
+DEBUG - 2025-06-30 21:19:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:19:34 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:19:34 --> Grand Total dari cart: 0
+DEBUG - 2025-06-30 21:19:34 --> Jumlah item di keranjang: 0
+DEBUG - 2025-06-30 21:19:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-06-30 21:19:34 --> Cart Class Initialized
+DEBUG - 2025-06-30 21:19:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:19:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:20:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-30 21:20:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

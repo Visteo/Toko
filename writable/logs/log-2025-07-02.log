@@ -1,0 +1,261 @@
+DEBUG - 2025-07-02 12:38:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:38:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:38:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 12:38:54 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:38:54 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 12:38:54 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 12:38:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:39:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:39:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:39:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 12:39:16 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:39:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 12:39:16 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:39:16 --> Grand Total dari cart: 350000
+DEBUG - 2025-07-02 12:39:16 --> Jumlah item di keranjang: 1
+DEBUG - 2025-07-02 12:39:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 12:39:24 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:39:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 12:39:24 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:39:24 --> Grand Total dari cart: 528500
+DEBUG - 2025-07-02 12:39:24 --> Jumlah item di keranjang: 2
+DEBUG - 2025-07-02 12:39:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:39:37 --> createMidtransTransaction => no_faktur=202507020001, grand_total=528500, diskon=8500, amount_to_pay=520000
+INFO - 2025-07-02 12:39:37 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:40:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 12:40:10 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:40:10 --> Dibayar: 520000
+DEBUG - 2025-07-02 12:40:10 --> Kembalian: 0
+DEBUG - 2025-07-02 12:40:10 --> No Faktur: 202507020001
+DEBUG - 2025-07-02 12:40:10 --> Diskon: 8500
+DEBUG - 2025-07-02 12:40:10 --> Payment Method: midtrans
+DEBUG - 2025-07-02 12:40:10 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202507020001","kode_produk":"113","harga":35000,"modal":"20000","qty":10,"total_harga":350000,"untung":150000}
+DEBUG - 2025-07-02 12:40:10 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202507020001","kode_produk":"114","harga":25500,"modal":"15000","qty":7,"total_harga":178500,"untung":73500}
+DEBUG - 2025-07-02 12:40:10 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202507020001","tgl_jual":"2025-07-02","jam":"12:40:10","grand_total":528500,"diskon":"8500","total_setelah_diskon":520000,"dibayar":520000,"kembalian":0,"id_user":"2","payment_method":"midtrans","payment_status":"pending"}
+DEBUG - 2025-07-02 12:40:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:40:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 12:40:12 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:40:12 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 12:40:12 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 12:40:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 12:40:13 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:40:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:40:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:40:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:40:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:40:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 12:41:50 --> Cart Class Initialized
+DEBUG - 2025-07-02 12:41:50 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 12:41:50 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 12:41:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 12:41:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:23:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:23:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:23:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:23:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:23:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:23:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:24:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:24:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:24:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:24:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:24:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:24:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:24:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:30:14 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:30:14 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:30:14 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:30:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:30:26 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:30:26 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:30:26 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:30:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:30:31 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:30:31 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:30:31 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:30:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:30:36 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:30:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:30:36 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:30:36 --> Grand Total dari cart: 250000
+DEBUG - 2025-07-02 20:30:36 --> Jumlah item di keranjang: 1
+DEBUG - 2025-07-02 20:30:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:30:43 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:30:43 --> Dibayar: 250000
+DEBUG - 2025-07-02 20:30:43 --> Kembalian: 0
+DEBUG - 2025-07-02 20:30:43 --> No Faktur: 202507020001
+DEBUG - 2025-07-02 20:30:43 --> Diskon: 0
+DEBUG - 2025-07-02 20:30:43 --> Payment Method: cash
+ERROR - 2025-07-02 20:30:43 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_rinci_jual`, CONSTRAINT `fk_rinci_faktur` FOREIGN KEY (`no_faktur`) REFERENCES `tbl_jual` (`no_faktur`) ON DELETE CASCADE ON UPDATE CASCADE) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(65): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(216): App\Models\ModelPenjualan->InsertRinciJual(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->postSimpanTransaksi()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-07-02 20:30:43 --> Exception saat menyimpan rincian transaksi ke tbl_rinci_jual: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_rinci_jual`, CONSTRAINT `fk_rinci_faktur` FOREIGN KEY (`no_faktur`) REFERENCES `tbl_jual` (`no_faktur`) ON DELETE CASCADE ON UPDATE CASCADE)
+DEBUG - 2025-07-02 20:30:43 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202507020001","tgl_jual":"2025-07-02","jam":"20:30:43","grand_total":250000,"diskon":"0","total_setelah_diskon":250000,"dibayar":"250000","kembalian":"0","id_user":"1","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-07-02 20:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:30:47 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:30:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:30:48 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:30:48 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:30:48 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:30:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:30:49 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:30:49 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:30:49 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:30:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:31:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:31:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:31:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:31:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:31:23 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:31:23 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:31:23 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:32:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:32:10 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:32:10 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:32:10 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:32:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:32:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:32:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:32:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:32:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:32:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:32:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:32:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:34:14 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:34:14 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:34:14 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:34:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:34:37 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:34:37 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:34:37 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:34:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:34:43 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:34:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:34:43 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:34:43 --> Grand Total dari cart: 250000
+DEBUG - 2025-07-02 20:34:43 --> Jumlah item di keranjang: 1
+DEBUG - 2025-07-02 20:34:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:34:50 --> createMidtransTransaction => no_faktur=202507020002, grand_total=250000, diskon=5500, amount_to_pay=244500
+INFO - 2025-07-02 20:34:50 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:35:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:35:09 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:35:09 --> Dibayar: 244500
+DEBUG - 2025-07-02 20:35:09 --> Kembalian: 0
+DEBUG - 2025-07-02 20:35:09 --> No Faktur: 202507020002
+DEBUG - 2025-07-02 20:35:09 --> Diskon: 5500
+DEBUG - 2025-07-02 20:35:09 --> Payment Method: midtrans
+DEBUG - 2025-07-02 20:35:09 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202507020002","kode_produk":"111","harga":25000,"modal":"15000","qty":10,"total_harga":250000,"untung":100000}
+DEBUG - 2025-07-02 20:35:09 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202507020002","tgl_jual":"2025-07-02","jam":"20:35:09","grand_total":250000,"diskon":"5500","total_setelah_diskon":244500,"dibayar":244500,"kembalian":0,"id_user":"1","payment_method":"midtrans","payment_status":"pending"}
+DEBUG - 2025-07-02 20:35:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:35:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:35:12 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:35:12 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 20:35:12 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 20:35:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 20:35:12 --> Cart Class Initialized
+DEBUG - 2025-07-02 20:35:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 20:35:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:03:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:04:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:04:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:05:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:05:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:05:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:05:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:05:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:05:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 21:05:52 --> Cart Class Initialized
+DEBUG - 2025-07-02 21:05:52 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 21:05:52 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 21:05:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:05:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 21:05:58 --> Cart Class Initialized
+DEBUG - 2025-07-02 21:05:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 21:05:58 --> Cart Class Initialized
+DEBUG - 2025-07-02 21:05:58 --> Grand Total dari cart: 175000
+DEBUG - 2025-07-02 21:05:58 --> Jumlah item di keranjang: 1
+DEBUG - 2025-07-02 21:06:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 21:06:04 --> Cart Class Initialized
+DEBUG - 2025-07-02 21:06:04 --> Dibayar: 175000
+DEBUG - 2025-07-02 21:06:04 --> Kembalian: 0
+DEBUG - 2025-07-02 21:06:04 --> No Faktur: 202507020003
+DEBUG - 2025-07-02 21:06:04 --> Diskon: 0
+DEBUG - 2025-07-02 21:06:04 --> Payment Method: cash
+DEBUG - 2025-07-02 21:06:04 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202507020003","kode_produk":"113","harga":35000,"modal":"20000","qty":5,"total_harga":175000,"untung":75000}
+DEBUG - 2025-07-02 21:06:04 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202507020003","tgl_jual":"2025-07-02","jam":"21:06:04","grand_total":175000,"diskon":"0","total_setelah_diskon":175000,"dibayar":"175000","kembalian":"0","id_user":"1","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-07-02 21:06:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 21:06:09 --> Cart Class Initialized
+DEBUG - 2025-07-02 21:06:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 21:06:09 --> Cart Class Initialized
+DEBUG - 2025-07-02 21:06:09 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 21:06:09 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 21:06:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 21:06:10 --> Cart Class Initialized
+DEBUG - 2025-07-02 21:06:10 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 21:06:10 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 21:06:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:09:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-02 21:09:19 --> Cart Class Initialized
+DEBUG - 2025-07-02 21:09:19 --> Grand Total dari cart: 0
+DEBUG - 2025-07-02 21:09:19 --> Jumlah item di keranjang: 0
+DEBUG - 2025-07-02 21:09:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:09:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:09:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:12:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 21:13:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 23:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 23:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 23:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 23:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 23:38:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 23:38:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 23:46:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

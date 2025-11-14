@@ -1,0 +1,1280 @@
+DEBUG - 2025-11-04 20:32:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:32:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:32:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:37:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:37:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:37:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:37:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:37:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:38:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:39:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:40:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:40:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:40:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:40:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:40:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:41:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:41:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:42:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:42:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:42:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:42:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:43:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:44:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:44:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:46:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:48:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 20:48:05 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 20:48:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:48:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'001\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'001\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:48:05 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'001\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'001\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'001\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 20:48:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:49:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 20:49:54 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 20:49:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:49:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'112\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'112\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:49:54 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'112\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'112\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'112\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 20:50:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 20:50:49 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 20:50:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:50:49 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:50:49 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 20:50:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 20:50:55 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 20:50:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:50:55 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:50:55 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'220\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 20:51:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 20:51:36 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 20:51:36 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:51:36 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'223\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'223\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:51:36 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'223\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'223\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'223\', \'Lada Hitam Bubuk\', \'4\', \'1\', \'25000\', \'32000\', \'40\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 20:52:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:52:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:52:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:52:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:52:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:53:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:53:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:53:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:53:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:53:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:53:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:53:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:53:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:53:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:54:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:55:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:55:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:55:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:55:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:55:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:55:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:55:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:55:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:55:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:56:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:56:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:57:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:57:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:58:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:58:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 20:59:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 20:59:01 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 20:59:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:59:01 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 20:59:01 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 21:01:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:02:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 21:02:35 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 21:02:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:02:35 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:02:35 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 21:03:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 21:03:24 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 21:03:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:03:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:03:24 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 21:03:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 21:03:27 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 21:03:27 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:03:27 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:03:27 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 21:04:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 21:04:10 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 21:04:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:04:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:04:10 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 21:04:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:04:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-04 21:04:26 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`)) in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-11-04 21:04:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+[Method: POST, Route: produk/insert-data]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 2 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:04:26 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 4 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-04 21:04:26 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`db_kasir`.`tbl_produk`, CONSTRAINT `tbl_produk_ibfk_1` FOREIGN KEY (`kode_produk`) REFERENCES `tbl_rinci_jual` (`kode_produk`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (\'115\', \'Rosemary Bubuk\', \'3\', \'1\', \'40000\', \'43000\', \'25\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbl_produk` (`kode_produk`, `nama_produk`, `id_kategori`, `id_satuan`, `harga_beli`, `harga_jual`, `stok`) VALUES (:kode_produk:, :nama_produk:, :id_kategori:, :id_satuan:, :harga_beli:, :harga_jual:, :stok:)', [...], false)
+ 5 APPPATH\Models\ModelProduk.php(20): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Produk.php(73): App\Models\ModelProduk->InsertData([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Produk->postInsertData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 21:06:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:06:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:06:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:07:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:07:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:07:32 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:07:32 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:07:32 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:07:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:07:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:07:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:08:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:09:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:10:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:10:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:10:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:10:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:10:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:11:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:11:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:11:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:11:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:11:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:13:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:13:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:13:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:13:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:16:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:16:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:16:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:16:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:18:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:18:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:19:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:19:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:21:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:21:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:21:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:21:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:21:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:21:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:21:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:21:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:22:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:23:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:23:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:24:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:24:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:24:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:24:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:25:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:25:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:26:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:26:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:27:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:27:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:27:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:28:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:28:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:29:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:29:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:30:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:30:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:30:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:30:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:31:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:31:12 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:31:12 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:31:12 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:31:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:31:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:31:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:31:28 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:31:28 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:31:28 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:31:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:31:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:31:59 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:00 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:00 --> Grand Total dari cart: 105000
+DEBUG - 2025-11-04 21:32:00 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 21:32:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:12 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:12 --> Dibayar: 110000
+DEBUG - 2025-11-04 21:32:12 --> Kembalian: 5000
+DEBUG - 2025-11-04 21:32:12 --> No Faktur: 202511040001
+DEBUG - 2025-11-04 21:32:12 --> Diskon: 0
+DEBUG - 2025-11-04 21:32:12 --> Payment Method: cash
+DEBUG - 2025-11-04 21:32:12 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202511040001","kode_produk":"110","harga":35000,"modal":"30000","qty":3,"total_harga":105000,"untung":15000}
+DEBUG - 2025-11-04 21:32:12 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202511040001","tgl_jual":"2025-11-04","jam":"21:32:12","grand_total":105000,"diskon":"0","total_setelah_diskon":105000,"dibayar":"110000","kembalian":"5000","id_user":"1","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-11-04 21:32:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:15 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:16 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:16 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:32:16 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:32:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:16 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:16 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:32:16 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:32:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:32:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:32:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:37 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:37 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:37 --> Grand Total dari cart: 52000
+DEBUG - 2025-11-04 21:32:37 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 21:32:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:46 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:46 --> Dibayar: 52000
+DEBUG - 2025-11-04 21:32:46 --> Kembalian: 0
+DEBUG - 2025-11-04 21:32:46 --> No Faktur: 202511040002
+DEBUG - 2025-11-04 21:32:46 --> Diskon: 0
+DEBUG - 2025-11-04 21:32:46 --> Payment Method: cash
+DEBUG - 2025-11-04 21:32:46 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202511040002","kode_produk":"111","harga":26000,"modal":"22000","qty":2,"total_harga":52000,"untung":8000}
+DEBUG - 2025-11-04 21:32:46 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202511040002","tgl_jual":"2025-11-04","jam":"21:32:46","grand_total":52000,"diskon":"0","total_setelah_diskon":52000,"dibayar":"52000","kembalian":"0","id_user":"1","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-11-04 21:32:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:51 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:52 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:52 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:32:52 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:32:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:32:52 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:32:52 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:32:52 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:32:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:33:03 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:33:03 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:33:03 --> Grand Total dari cart: 24000
+DEBUG - 2025-11-04 21:33:03 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 21:33:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:33:06 --> createMidtransTransaction => no_faktur=202511040003, grand_total=24000, diskon=0, amount_to_pay=24000
+INFO - 2025-11-04 21:33:06 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:33:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:33:39 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:33:39 --> Dibayar: 24000
+DEBUG - 2025-11-04 21:33:39 --> Kembalian: 0
+DEBUG - 2025-11-04 21:33:39 --> No Faktur: 202511040003
+DEBUG - 2025-11-04 21:33:39 --> Diskon: 0
+DEBUG - 2025-11-04 21:33:39 --> Payment Method: midtrans
+DEBUG - 2025-11-04 21:33:39 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202511040003","kode_produk":"222","harga":24000,"modal":"20000","qty":1,"total_harga":24000,"untung":4000}
+DEBUG - 2025-11-04 21:33:39 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202511040003","tgl_jual":"2025-11-04","jam":"21:33:39","grand_total":24000,"diskon":"0","total_setelah_diskon":24000,"dibayar":24000,"kembalian":0,"id_user":"1","payment_method":"midtrans","payment_status":"pending"}
+DEBUG - 2025-11-04 21:33:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:33:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:33:41 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:33:41 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:33:41 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:33:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:33:41 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:33:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:33:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:34:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:34:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:34:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:34:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:34:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:34:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:34:30 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:34:30 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:34:30 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:34:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:40:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:40:05 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:40:05 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:40:05 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:40:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:40:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:40:12 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:40:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:40:12 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:40:12 --> Grand Total dari cart: 50000
+DEBUG - 2025-11-04 21:40:12 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 21:40:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:40:23 --> createMidtransTransaction => no_faktur=202511040004, grand_total=50000, diskon=2000, amount_to_pay=48000
+INFO - 2025-11-04 21:40:23 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:40:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:40:38 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:40:38 --> Dibayar: 48000
+DEBUG - 2025-11-04 21:40:38 --> Kembalian: 0
+DEBUG - 2025-11-04 21:40:38 --> No Faktur: 202511040004
+DEBUG - 2025-11-04 21:40:38 --> Diskon: 2000
+DEBUG - 2025-11-04 21:40:38 --> Payment Method: midtrans
+DEBUG - 2025-11-04 21:40:38 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202511040004","kode_produk":"114","harga":25000,"modal":"20000","qty":2,"total_harga":50000,"untung":10000}
+ERROR - 2025-11-04 21:40:38 --> mysqli_sql_exception: Unknown column 'payment_status' in 'field list' in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(48): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(232): App\Models\ModelPenjualan->InsertJual(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->postSimpanTransaksi()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-11-04 21:40:38 --> Exception saat menyimpan transaksi ke tbl_jual: Unknown column 'payment_status' in 'field list'
+DEBUG - 2025-11-04 21:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:40:40 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:40:40 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:40:40 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:40:40 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:41:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:41:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:41:29 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:41:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:41:29 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:41:29 --> Grand Total dari cart: 30000
+DEBUG - 2025-11-04 21:41:29 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 21:41:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:41:31 --> createMidtransTransaction => no_faktur=202511040004, grand_total=30000, diskon=0, amount_to_pay=30000
+INFO - 2025-11-04 21:41:31 --> Cart Class Initialized
+ERROR - 2025-11-04 21:41:32 --> Gagal membuat Snap Token: Midtrans API is returning API error. HTTP status code: 400 API response: {"error_messages":["transaction_details.order_id has already been taken"]}
+DEBUG - 2025-11-04 21:41:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:41:36 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:41:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:41:36 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:41:36 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:41:36 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:41:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:41:37 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:41:37 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:41:37 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:41:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:41:55 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:41:55 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:41:55 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:41:55 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:41:55 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:41:55 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:41:55 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:42:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:42:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:03 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:04 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:04 --> Grand Total dari cart: 26000
+DEBUG - 2025-11-04 21:42:04 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 21:42:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:42:06 --> createMidtransTransaction => no_faktur=202511040004, grand_total=26000, diskon=0, amount_to_pay=26000
+INFO - 2025-11-04 21:42:06 --> Cart Class Initialized
+ERROR - 2025-11-04 21:42:06 --> Gagal membuat Snap Token: Midtrans API is returning API error. HTTP status code: 400 API response: {"error_messages":["transaction_details.order_id sudah digunakan"]}
+DEBUG - 2025-11-04 21:42:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:11 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:12 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:12 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:42:12 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:42:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:12 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:12 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:42:12 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:42:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:42:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:24 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:24 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:24 --> Grand Total dari cart: 26000
+DEBUG - 2025-11-04 21:42:24 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 21:42:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:34 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:34 --> Dibayar: 30000
+DEBUG - 2025-11-04 21:42:34 --> Kembalian: 4000
+DEBUG - 2025-11-04 21:42:34 --> No Faktur: 202511040004
+DEBUG - 2025-11-04 21:42:34 --> Diskon: 0
+DEBUG - 2025-11-04 21:42:34 --> Payment Method: cash
+DEBUG - 2025-11-04 21:42:34 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202511040004","kode_produk":"111","harga":26000,"modal":"22000","qty":1,"total_harga":26000,"untung":4000}
+ERROR - 2025-11-04 21:42:34 --> mysqli_sql_exception: Unknown column 'payment_status' in 'field list' in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(48): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(232): App\Models\ModelPenjualan->InsertJual(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->postSimpanTransaksi()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-11-04 21:42:34 --> Exception saat menyimpan transaksi ke tbl_jual: Unknown column 'payment_status' in 'field list'
+DEBUG - 2025-11-04 21:42:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:42:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:37 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:37 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:37 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:42:37 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:42:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:38 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:38 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:42:38 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:42:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:42:47 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:42:47 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:42:47 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:43:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:43:14 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:43:14 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:43:14 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:43:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:43:15 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:43:15 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:43:15 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:43:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:43:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:43:49 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:43:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:43:50 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:43:50 --> Grand Total dari cart: 24000
+DEBUG - 2025-11-04 21:43:50 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 21:43:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:43:55 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:43:55 --> Dibayar: 30000
+DEBUG - 2025-11-04 21:43:55 --> Kembalian: 6000
+DEBUG - 2025-11-04 21:43:55 --> No Faktur: 202511040004
+DEBUG - 2025-11-04 21:43:55 --> Diskon: 0
+DEBUG - 2025-11-04 21:43:55 --> Payment Method: cash
+DEBUG - 2025-11-04 21:43:55 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202511040004","kode_produk":"222","harga":24000,"modal":"20000","qty":1,"total_harga":24000,"untung":4000}
+ERROR - 2025-11-04 21:43:55 --> mysqli_sql_exception: Unknown column 'payment_status' in 'field list' in D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\xampp\htdocs\toko\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tb...', 0)
+#1 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 D:\xampp\htdocs\toko\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 D:\xampp\htdocs\toko\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 D:\xampp\htdocs\toko\app\Models\ModelPenjualan.php(48): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\xampp\htdocs\toko\app\Controllers\Penjualan.php(232): App\Models\ModelPenjualan->InsertJual(Array)
+#6 D:\xampp\htdocs\toko\system\CodeIgniter.php(933): App\Controllers\Penjualan->postSimpanTransaksi()
+#7 D:\xampp\htdocs\toko\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Penjualan))
+#8 D:\xampp\htdocs\toko\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\toko\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\xampp\htdocs\toko\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\xampp\htdocs\toko\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-11-04 21:43:55 --> Exception saat menyimpan transaksi ke tbl_jual: Unknown column 'payment_status' in 'field list'
+DEBUG - 2025-11-04 21:44:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:44:00 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:44:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:44:00 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:44:00 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:44:00 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:44:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:44:00 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:44:00 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:44:00 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:45:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:45:04 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:45:04 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:45:04 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:45:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:45:05 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:45:05 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:45:05 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:45:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:45:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:45:13 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:45:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:45:13 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:45:13 --> Grand Total dari cart: 26000
+DEBUG - 2025-11-04 21:45:13 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 21:45:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:45:19 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:45:19 --> Dibayar: 30000
+DEBUG - 2025-11-04 21:45:19 --> Kembalian: 4000
+DEBUG - 2025-11-04 21:45:19 --> No Faktur: 202511040004
+DEBUG - 2025-11-04 21:45:19 --> Diskon: 0
+DEBUG - 2025-11-04 21:45:19 --> Payment Method: cash
+DEBUG - 2025-11-04 21:45:19 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202511040004","kode_produk":"111","harga":26000,"modal":"22000","qty":1,"total_harga":26000,"untung":4000}
+DEBUG - 2025-11-04 21:45:19 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202511040004","tgl_jual":"2025-11-04","jam":"21:45:19","grand_total":26000,"diskon":"0","total_setelah_diskon":26000,"dibayar":"30000","kembalian":"4000","id_user":"1","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-11-04 21:45:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:45:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:45:28 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:45:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:45:28 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:45:28 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:45:28 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:45:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 21:45:29 --> Cart Class Initialized
+DEBUG - 2025-11-04 21:45:29 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 21:45:29 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 21:48:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:48:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:48:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:50:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:50:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:51:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 21:51:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:08:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:09:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:09:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:09:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:09:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:09:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:09:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:10:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:10:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:10:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:10:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:10:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:10:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:10:24 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:10:24 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 22:10:24 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 22:10:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:10:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:10:39 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:10:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:10:39 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:10:39 --> Grand Total dari cart: 16000
+DEBUG - 2025-11-04 22:10:39 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 22:10:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:10:54 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:10:54 --> Dibayar: 20000
+DEBUG - 2025-11-04 22:10:54 --> Kembalian: 4000
+DEBUG - 2025-11-04 22:10:54 --> No Faktur: 202511040005
+DEBUG - 2025-11-04 22:10:54 --> Diskon: 0
+DEBUG - 2025-11-04 22:10:54 --> Payment Method: cash
+DEBUG - 2025-11-04 22:10:54 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202511040005","kode_produk":"231","harga":16000,"modal":"14000","qty":1,"total_harga":16000,"untung":2000}
+DEBUG - 2025-11-04 22:10:54 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202511040005","tgl_jual":"2025-11-04","jam":"22:10:54","grand_total":16000,"diskon":"0","total_setelah_diskon":16000,"dibayar":"20000","kembalian":"4000","id_user":"2","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-11-04 22:10:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:10:57 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:10:58 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:10:58 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 22:10:58 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 22:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:10:58 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:10:58 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 22:10:58 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 22:11:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:11:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:11:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:11:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:11:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:11:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:14:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:21:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:21:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:21:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:21:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:21:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:21:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:21:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:21:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:21:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:32:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:32:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:32:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:33:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:33:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:34:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:34:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:34:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:34:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:34:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:40:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:40:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:40:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-04 22:40:53 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: laporan/printLaporanBulanan/11/2025]
+in SYSTEMPATH\Database\BaseConnection.php on line 941.
+ 1 SYSTEMPATH\Model.php(714): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(920): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Laporan.php(147): CodeIgniter\Model->__call('RingkasanBulanan', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->printLaporanBulanan('11', '2025')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-04 22:47:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:47:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:47:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:48:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:48:45 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:48:45 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 22:48:45 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 22:48:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:48:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:48:58 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:48:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:48:59 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:48:59 --> Grand Total dari cart: 480000
+DEBUG - 2025-11-04 22:48:59 --> Jumlah item di keranjang: 1
+DEBUG - 2025-11-04 22:49:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:49:08 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:49:08 --> Dibayar: 500000
+DEBUG - 2025-11-04 22:49:08 --> Kembalian: 20000
+DEBUG - 2025-11-04 22:49:08 --> No Faktur: 202511040006
+DEBUG - 2025-11-04 22:49:08 --> Diskon: 0
+DEBUG - 2025-11-04 22:49:08 --> Payment Method: cash
+DEBUG - 2025-11-04 22:49:08 --> Berhasil menyimpan rincian transaksi ke tbl_rinci_jual: {"no_faktur":"202511040006","kode_produk":"222","harga":24000,"modal":"20000","qty":20,"total_harga":480000,"untung":80000}
+DEBUG - 2025-11-04 22:49:08 --> Berhasil menyimpan transaksi ke tbl_jual: {"no_faktur":"202511040006","tgl_jual":"2025-11-04","jam":"22:49:08","grand_total":480000,"diskon":"0","total_setelah_diskon":480000,"dibayar":"500000","kembalian":"20000","id_user":"1","payment_method":"cash","payment_status":"paid"}
+DEBUG - 2025-11-04 22:49:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:49:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:49:11 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:49:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:49:11 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:49:11 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 22:49:11 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 22:49:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:49:12 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:49:12 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 22:49:12 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 22:49:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:49:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:49:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:49:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:50:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:51:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:51:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-04 22:51:23 --> Cart Class Initialized
+DEBUG - 2025-11-04 22:51:23 --> Grand Total dari cart: 0
+DEBUG - 2025-11-04 22:51:23 --> Jumlah item di keranjang: 0
+DEBUG - 2025-11-04 22:51:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:51:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:51:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:51:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:51:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:51:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:52:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:52:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:52:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:52:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:53:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:53:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:53:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:53:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:54:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:54:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-04 22:56:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
